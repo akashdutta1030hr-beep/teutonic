@@ -9,7 +9,8 @@ Noise perturbation will not clear `delta` on a mature king — it is a pipeline
 test stub, not a strategy. Real dethrones come from real fine-tuning (LoRA,
 full fine-tune, distillation, whatever) against the pinned king. The protocol
 does not prescribe the training recipe; swap the perturb step for an actual
-training loop and the rest of this script applies unchanged.
+training loop (`python -m train --king ... --output ...`) and the rest of this
+script applies unchanged.
 """
 import argparse
 import json
